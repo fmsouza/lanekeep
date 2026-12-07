@@ -39,7 +39,7 @@ jobs:
           toolchain: "1.95.0"
           components: rustfmt, clippy
 
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+      - uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
         with:
           tool: just,cargo-nextest,cargo-deny,cargo-machete,typos
 
@@ -62,7 +62,7 @@ jobs:
         with:
           toolchain: "1.95.0"
 
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+      - uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
         with:
           tool: just,cargo-nextest
 
@@ -83,7 +83,7 @@ jobs:
         with:
           toolchain: "1.95.0"
 
-      - uses: taiki-e/install-action@1e29709c0ec63babbe8f266397a465f29a825f91 # v2.87.31
+      - uses: taiki-e/install-action@b581dad4aab2de49d9f6c9a8dfadeeef765c8960 # v2.90.13
         with:
           tool: cargo-deny
 
